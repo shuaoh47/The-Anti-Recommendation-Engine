@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Anti-Recommendation Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="hero">
+            <h1>CONFIRM YOUR BIAS.<br>OR BREAK IT.</h1>
+            <h2>The Anti-Recommendation Engine.</h2>
+            <p class="intro">
+                You know what you like. That is not interesting. You know what you hate. That is where the data lives. 
+                This system does not want to make you happy; it wants to prove you wrong. 
+                Tell us what you avoid, and tell us why. We will find the exception.
+            </p>
+        </header>
+
+        <section id="input-section" class="engine-interface">
+            <div class="field-group">
+                <label for="avoid-input">I AVOID</label>
+                <textarea id="avoid-input" placeholder="- Item&#10;- Item"></textarea>
+            </div>
+            
+            <div class="field-group">
+                <label for="reason-input">WHY I AVOID THEM</label>
+                <textarea id="reason-input" placeholder="- Reason&#10;- Reason"></textarea>
+            </div>
+
+            <div class="controls">
+                <button id="diagnose-btn">[ DIAGNOSE ]</button>
+            </div>
+        </section>
+
+        <section id="results-section" class="hidden">
+            <div class="section-header">THE EXCEPTION</div>
+            <div id="results-container">
+                <!-- Results injected here -->
+            </div>
+            <div class="controls" style="margin-top: 4rem;">
+                <button class="secondary-btn" onclick="location.reload()">[ REJECT ]</button>
+                <button class="secondary-btn" onclick="location.reload()">[ I WAS WRONG ]</button>
+            </div>
+        </section>
+
+        <footer>
+            The Anti-Recommendation Engine. Conceptualized 2026. No cookies. No tracking. Just friction.
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
